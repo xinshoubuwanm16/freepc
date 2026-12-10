@@ -100,4 +100,10 @@
       });
     }, { passive: true });
   }
+  /* ---------------- 应用内入口是 pc.html，隐藏绕回选择页的链接 ---------------- */
+  if (/workbuddy\.host$/i.test(location.hostname)) {
+    document.querySelectorAll(".home-link").forEach(function (a) {
+      a.parentNode.removeChild(a);
+    });
+  }
 })();
