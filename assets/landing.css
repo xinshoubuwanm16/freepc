@@ -214,3 +214,24 @@ svg { display: block; }
   .entry h2 { font-size: 19.5px; }
   .foot { flex-direction: column; align-items: flex-start; gap: 6px; padding-bottom: 26px; }
 }
+
+/* ---------------- 入口延迟徽标 ---------------- */
+.pl {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 6px; flex: none;
+  padding: 4px 10px 4px 8px; border-radius: 999px;
+  background: var(--soft); font-size: 11.5px; font-weight: 700;
+  color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap;
+  transition: background .2s, color .2s;
+}
+.pl i {
+  width: 6px; height: 6px; border-radius: 50%; flex: none; background: #c9ccd3;
+  box-shadow: 0 0 0 3px rgba(201, 204, 211, .18);
+  transition: background .2s, box-shadow .2s;
+}
+.pl[data-s="good"] { background: rgba(18, 183, 106, .08); color: #0c8a52; }
+.pl[data-s="good"] i { background: var(--green); box-shadow: 0 0 0 3px rgba(18, 183, 106, .16); }
+.pl[data-s="mid"] { background: rgba(255, 178, 0, .13); color: #92700a; }
+.pl[data-s="mid"] i { background: var(--yellow); box-shadow: 0 0 0 3px rgba(255, 178, 0, .18); }
+.pl[data-s="bad"] { background: rgba(229, 72, 77, .08); color: #bf3531; }
+.pl[data-s="bad"] i { background: #e5484d; box-shadow: 0 0 0 3px rgba(229, 72, 77, .14); }
+.pl[data-s="none"] { background: #f1f2f4; color: var(--faint); }
