@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* 应用内直接进入官网，不再显示选择页 */
+if (/(^|\.)workbuddy\.host$/i.test(location.hostname)) {
+  location.replace("pc.html" + location.search + location.hash);
+}
+</script>
 <title>LY云计算 — 选择入口</title>
 <meta name="description" content="LY云计算入口页：应用版加载快、访问稳定；网页版是完整官网与客户端下载页，托管在海外节点，部分地区可能访问受限。两边内容一致。">
 <meta name="theme-color" content="#ffffff">
