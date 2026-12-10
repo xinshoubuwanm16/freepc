@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>客户端下载与上手 — LY云计算</title>
+<meta name="description" content="LY云计算提供免费的 Windows 云桌面。下载客户端，点一下连接，系统和应用都在云端跑。不设付费门槛，不限时长，不用绑支付方式。支持 Windows、Android、网页端，另有 macOS、iOS、Linux、电视与手表客户端。">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="LY云计算 — 免费的 Windows 云电脑">
+<meta property="og:description" content="免费开放，不设付费门槛。装好客户端点一下连接，系统和应用都在云端跑。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232f6bfa'/%3E%3Ctext x='16' y='21.5' text-anchor='middle' font-family='Arial,sans-serif' font-size='13' font-weight='bold' fill='%23fff'%3ELY%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<!-- ================================ 导航 ================================ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="LY云计算 首页">
+      <svg class="mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#4d86ff"/><stop offset="1" stop-color="#1a52d8"/>
+        </linearGradient></defs>
+        <rect width="32" height="32" rx="9" fill="url(#lg)"/>
+        <text x="16" y="21.8" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#fff" letter-spacing="-0.4">LY</text>
+      </svg>
+      <span class="brand-txt">LY云计算</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="index.html">返回首页</a>
+      <a href="#free">免费范围</a>
+      <a href="#features">功能</a>
+      <a href="#start">上手</a>
+      <a href="#download">下载</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-dark btn-nav" href="downloads/LYCloudPC-Windows-1.4.4-x64.exe" download>免费下载</a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================================= 首屏 ================================ -->
+<section class="hero">
+  <div class="wrap">
+    <span class="pill-badge"><i></i>永久免费 · 无需绑支付方式</span>
+    <h1 class="hero-title">免费的 Windows 云电脑<br>装好客户端<span class="grad">就能用</span></h1>
+    <p class="hero-sub">系统和应用都在云端跑，本地只负责显示画面、接收键鼠。老笔记本、办公室的机器、安卓手机，点一下「连接」就多一台电脑。</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-dark btn-lg" href="downloads/LYCloudPC-Windows-1.4.4-x64.exe" download>
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 7.9h7.5v7.1L3 19.4v-6Zm8.6-9.3L21 2.9v8.6h-9.4V4.1Zm0 9.3H21v8.6l-9.4-1.3v-7.3Z"/></svg>
+        Windows 下载
+      </a>
+      <a class="btn btn-ghost btn-lg" href="#start">先看怎么用</a>
+    </div>
+
+    <!-- 平台卡片行 -->
+    <div class="plats" role="list">
+      <a class="plat" role="listitem" href="downloads/LYCloudPC-Windows-1.4.4-x64.exe" download>
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 7.9h7.5v7.1L3 19.4v-6Zm8.6-9.3L21 2.9v8.6h-9.4V4.1Zm0 9.3H21v8.6l-9.4-1.3v-7.3Z"/></svg></span>
+        <span class="plat-t">Windows</span>
+      </a>
+      <a class="plat" role="listitem" href="downloads/LYCloudPC-macOS-1.0.2-arm64.dmg" download>
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.6 2.2-1.6 2.7-.4 6.7 1.1 8.9.7 1.1 1.6 2.3 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 2-1.1 2.7-2.1.9-1.2 1.2-2.5 1.2-2.5-.1 0-2.4-.9-2.4-3.6ZM14.2 5.9c.6-.8 1-1.8.9-2.9-.9.1-2 .6-2.6 1.4-.6.7-1.1 1.8-.9 2.8 1 .1 2-.5 2.6-1.3Z"/></svg></span>
+        <span class="plat-t">macOS</span>
+      </a>
+      <a class="plat" role="listitem" href="downloads/LYCloudPC-iOS-1.2.0-unsigned.ipa" download>
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1 2v13h6V4H9Z"/></svg></span>
+        <span class="plat-t">iOS</span>
+      </a>
+      <a class="plat" role="listitem" href="downloads/LYCloudPC-Android-2.12.apk" download>
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 9h12v8a2 2 0 0 1-2 2h-1v2a1.5 1.5 0 0 1-3 0v-2h-2v2a1.5 1.5 0 0 1-3 0v-2H7a2 2 0 0 1-2-2V9Zm1.3-2.4 1-1.7a.4.4 0 0 1 .7.4l-1 1.7a5.9 5.9 0 0 0-1.2.6.4.4 0 0 1-.3-.7l.8-1.9-1.6-2.1a.4.4 0 0 1 .6-.5l1.5 2c.4-.1.9-.2 1.4-.2s1 .1 1.4.2l1.5-2a.4.4 0 0 1 .6.5l-1.6 2.1.8 1.9a.4.4 0 0 1-.3.7 5.9 5.9 0 0 0-1.2-.6l-1-1.7a.4.4 0 0 1 .7-.4l1 1.7"/></svg></span>
+        <span class="plat-t">Android</span>
+      </a>
+      <a class="plat" role="listitem" href="https://github.com/xinshoubuwanm16/freepc/releases/latest/download/LYCloudPC-Linux-1.0.2-amd64.deb" download>
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 3-2 3 2 3v-2h3V9H8V7Zm7 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM7 19h10v1.5H7V19Z"/></svg></span>
+        <span class="plat-t">Linux</span>
+      </a>
+      <a class="plat" role="listitem" href="#download">
+        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 5h13a2 2 0 0 1 2 2v7H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm14 3h2.2a2 2 0 0 1 1.7.9l1.6 2.9V17h-1.4a2.5 2.5 0 0 1-4.9 0h-5.4a2.5 2.5 0 0 1-4.9 0H2v-1h17v-3.1L17.4 10H16V8Z"/></svg></span>
+        <span class="plat-t">电视 / 手表</span>
+      </a>
+    </div>
+
+    <p class="hero-note">Windows 1.4.4 · 1.2 MB<span>·</span>也可用 Android 与网页端连接</p>
+
+    <!-- 产品视觉：笔记本 + 手机 -->
+    <div class="stage">
+      <div class="stage-bg"></div>
+
+      <svg class="sticker st-star" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 1.5c1.4 8.9 4.6 12.9 14.9 15.6-10.3 2.7-13.5 6.7-14.9 15.6-1.4-8.9-4.6-12.9-14.9-15.6C15.4 14.4 18.6 10.4 20 1.5Z" fill="#8632e7"/>
+      </svg>
+      <svg class="sticker st-bolt" viewBox="0 0 34 46" aria-hidden="true">
+        <path d="M20.5 1 2 27.5h11.5L10 45 30 18.5H18.5L20.5 1Z" fill="#ffb200"/>
+      </svg>
+      <svg class="sticker st-thumb" viewBox="0 0 48 48" aria-hidden="true">
+        <path d="M14 20h7V10.5c0-2.2 1.8-4 4-4 .9 0 1.7.6 1.9 1.5l3.3 12h4.4c1.9 0 3.4 1.7 3.2 3.6l-2 15c-.2 1.6-1.5 2.8-3.1 2.8H14V20Z" fill="#2f6bfa"/>
+        <rect x="4" y="20" width="7" height="21" rx="2.4" fill="#2f6bfa"/>
+      </svg>
+      <div class="sticker st-free"><span>免费</span><small>永久开放</small></div>
+
+      <div class="laptop">
+        <div class="laptop-screen">
+          <div class="app">
+            <div class="app-bar">
+              <span class="dots"><i></i><i></i><i></i></span>
+              <span class="app-name">LY 云电脑</span>
+              <span class="app-live"><i></i>已连接</span>
+            </div>
+            <div class="app-body">
+              <aside class="app-side">
+                <p class="lab">我的云电脑</p>
+                <div class="side-item on">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm5 15h7v1H9v-1Z"/></svg>
+                  默认节点<span class="r ok">空闲</span>
+                </div>
+                <div class="side-item">
+                  <svg viewBox="0 0 24 24"><path d="M4 4h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm5 15h7v1H9v-1Z"/></svg>
+                  备用节点<span class="r">排队 1</span>
+                </div>
+                <p class="lab">快捷入口</p>
+                <div class="side-item">
+                  <svg viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7V3Z"/></svg>
+                  手动输入连接码
+                </div>
+                <div class="side-item">
+                  <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-7-7V3Zm1 2.1V12l5 3.4 1-1.7-4-2.7V5.1h-2Z"/></svg>
+                  最近连接
+                </div>
+              </aside>
+              <div class="app-main">
+                <div class="app-card">
+                  <h4>连接云电脑</h4>
+                  <p>节点由系统分配，不用填服务器地址</p>
+                  <div class="node-row"><span>当前节点</span><b>华东 · 空闲</b></div>
+                  <div class="app-cta">连接云电脑</div>
+                  <p class="app-hint">首次启动会自动完成环境检测</p>
+                </div>
+                <div class="desk" aria-hidden="true">
+                  <div class="desk-wall"></div>
+                  <div class="desk-icons">
+                    <div><i></i>此电脑</div><div><i></i>工作文件</div><div><i></i>回收站</div><div><i></i>浏览器</div>
+                    <div><i></i>编辑器</div><div><i></i>数据盘</div><div><i></i>设计稿</div><div><i></i>终端</div>
+                  </div>
+                  <div class="desk-mark">
+                    <svg viewBox="0 0 120 80" aria-hidden="true">
+                      <path d="M36 62a18 18 0 0 1-1.6-35.9A25 25 0 0 1 82 30a16 16 0 0 1 4 31.9H36Z" fill="currentColor"/>
+                    </svg>
+                    <span>LY 云桌面</span>
+                  </div>
+                  <div class="desk-task"><i></i><i></i><i></i><span>1920 × 1080</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+
+      <div class="phone">
+        <div class="phone-screen">
+          <div class="p-status"><span>9:41</span><span class="p-sig"></span></div>
+          <p class="p-title">LY 云电脑</p>
+          <div class="p-thumb"><div class="p-wall"></div><span class="p-live">已连接</span></div>
+          <div class="p-cta">连接云电脑</div>
+          <p class="p-meta">华东 · 空闲 · 1080p</p>
+        </div>
+      </div>
+    </div>
+    <p class="shot-cap">界面示意图，实际界面以客户端版本为准</p>
+  </div>
+</section>
+
+<!-- =============================== 免费范围 ============================== -->
+<section class="section" id="free">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="sec-label">免费范围</span>
+      <h2>先把「免费」说清楚</h2>
+      <p>基础云电脑资源对普通用户免费开放，不设付费门槛，也不藏收费项。</p>
+    </div>
+
+    <div class="free-grid">
+      <div class="card free-cell rv">
+        <span class="cell-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L19.5 7"/></svg></span>
+        <b>使用不收费</b>
+        <p>连上就用，不收使用费，也没有「免费试用 30 分钟」这类限制。基础功能对所有人都一样开放。</p>
+      </div>
+      <div class="card free-cell rv">
+        <span class="cell-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L19.5 7"/></svg></span>
+        <b>不用绑支付方式</b>
+        <p>下载安装后按提示连接即可，不需要填手机号以外的支付信息，也不会默认开通任何订阅。</p>
+      </div>
+      <div class="card free-cell rv">
+        <span class="cell-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L19.5 7"/></svg></span>
+        <b>环境已经装好</b>
+        <p>常用运行环境预装在云端桌面里，连上就是能直接用的系统，不用自己装系统、配依赖。</p>
+      </div>
+    </div>
+
+    <p class="note-band rv"><b>关于以后：</b>如果之后上线增强配置或增值功能，会先在官方 QQ 群里说明，现有免费功能不会突然变成收费项。我们不打算靠「先用免费把人骗进来，再锁住功能」这种方式做事。</p>
+  </div>
+</section>
+
+<!-- ================================ 功能 ================================ -->
+<section class="section soft" id="features">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-label">连上之后</span>
+      <h2>能做什么，<br class="br-pc">以及我们做了哪些取舍</h2>
+      <p>不堆参数，只说清楚真正影响日常使用的四件事。</p>
+    </div>
+
+    <div class="bento">
+      <article class="card feat rv">
+        <div class="feat-top">
+          <span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"/></svg></span>
+          <span class="feat-no">01</span>
+        </div>
+        <h3>不用填服务器地址</h3>
+        <p>打开客户端按「连接」就行，节点由系统分配，没有地址要抄，也不用自己在列表里挑。需要连指定机器时，也可以手动填地址或连接码。</p>
+      </article>
+
+      <article class="card feat rv">
+        <div class="feat-top">
+          <span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 17V9m5 8V5m5 12v-6m5 6V8"/><path d="M2 20h20"/></svg></span>
+          <span class="feat-no">02</span>
+        </div>
+        <h3>网络差时优先保住操作</h3>
+        <p>码率和帧率会跟着网络状况调整。波动时先保证鼠标键盘的响应，画面清晰度往后放——远控卡一下能忍，点不动很难忍。</p>
+      </article>
+
+      <article class="card feat rv">
+        <div class="feat-top">
+          <span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="2.5" y="4.5" width="13" height="10" rx="1.6"/><rect x="16" y="9" width="5.5" height="10.5" rx="1.6"/><path d="M6 18.5h5"/></svg></span>
+          <span class="feat-no">03</span>
+        </div>
+        <h3>三个平台都能进</h3>
+        <p>以 Windows 客户端为主，安卓端和网页端也可以连，操作方式基本一致，换台机器不用重学。桌面、iPhone、Linux、电视与手表也都有对应客户端。</p>
+      </article>
+
+      <article class="card feat rv">
+        <div class="feat-top">
+          <span class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3.5 21 12l-9 8.5L3 12l9-8.5Z"/><path d="m12 8.6 1.6 2.4 2.8.5-2 2.1.4 2.9-2.8-1.3-2.8 1.3.4-2.9-2-2.1 2.8-.5L12 8.6Z"/></svg></span>
+          <span class="feat-no">04</span>
+        </div>
+        <h3>出问题能说清原因</h3>
+        <p>连不上时会区分是地址解析、端口不通还是认证失败，并给出下一步建议；诊断日志可以导出，发到群里方便一起定位。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ 上手 ================================ -->
+<section class="section" id="start">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="sec-label">上手步骤</span>
+      <h2>从下载到进桌面，大概五分钟</h2>
+    </div>
+
+    <div class="steps">
+      <div class="card step rv">
+        <span class="step-n">01</span>
+        <h4>下载安装包</h4>
+        <p>点「下载客户端」，拿到对应你系统的安装包。存了很久的旧包偶尔会有兼容问题，建议每次重新下一次。</p>
+      </div>
+      <div class="card step rv">
+        <span class="step-n">02</span>
+        <h4>安装并启动</h4>
+        <p>按提示走完。首次启动会做一次环境检测，几秒钟，然后进主界面。</p>
+      </div>
+      <div class="card step rv">
+        <span class="step-n">03</span>
+        <h4>点「连接云电脑」</h4>
+        <p>等节点分配完就进桌面了。之后想再连，打开客户端点一下即可。</p>
+      </div>
+    </div>
+
+    <p class="step-note rv">卡在第二步或第三步，多半是版本或网络问题。FAQ 里写了排查顺序，也可以在 QQ 群里直接问。</p>
+  </div>
+</section>
+
+<!-- ================================ 下载 ================================ -->
+<section class="section soft" id="download">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-label">下载</span>
+      <h2>客户端免费下载</h2>
+      <p>Windows、macOS、iOS、Android 等安装包都放在本站直接下载，不跳第三方网盘；Linux 版体积较大，托管在 GitHub Releases。</p>
+    </div>
+
+
+
+    <div class="dl-hero rv">
+      <div class="dl-glow" aria-hidden="true"></div>
+      <div class="dl-hero-main">
+        <div class="dl-hd">
+          <span class="dl-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 7.9h7.5v7.1L3 19.4v-6Zm8.6-9.3L21 2.9v8.6h-9.4V4.1Zm0 9.3H21v8.6l-9.4-1.3v-7.3Z"/></svg></span>
+          <div>
+            <h3>Windows 客户端</h3>
+            <p class="dl-meta">版本 1.4.4 · 64 位 · 1.2 MB</p>
+          </div>
+        </div>
+        <p class="dl-file">LYCloudPC-Windows-1.4.4-x64.exe</p>
+        <ul class="dl-tags">
+          <li>Windows 10 / 11</li>
+          <li>免注册即可连接</li>
+          <li>单文件，下载即用</li>
+        </ul>
+      </div>
+      <div class="dl-hero-act">
+        <a class="btn btn-light btn-lg" href="downloads/LYCloudPC-Windows-1.4.4-x64.exe" download>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          下载 .exe
+        </a>
+        <a class="dl-minor" href="#faq">安装遇到问题？</a>
+      </div>
+    </div>
+
+    <div class="dl-grid">
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 9h12v8a2 2 0 0 1-2 2h-1v2a1.5 1.5 0 0 1-3 0v-2h-2v2a1.5 1.5 0 0 1-3 0v-2H7a2 2 0 0 1-2-2V9Zm1.3-2.4 1-1.7a.4.4 0 0 1 .7.4l-1 1.7a5.9 5.9 0 0 0-1.2.6.4.4 0 0 1-.3-.7l.8-1.9-1.6-2.1a.4.4 0 0 1 .6-.5l1.5 2c.4-.1.9-.2 1.4-.2s1 .1 1.4.2l1.5-2a.4.4 0 0 1 .6.5l-1.6 2.1.8 1.9a.4.4 0 0 1-.3.7 5.9 5.9 0 0 0-1.2-.6l-1-1.7a.4.4 0 0 1 .7-.4l1 1.7"/></svg></span>
+        <div class="dl-cell-b">
+          <b>Android</b>
+          <span>2.12 · 19.1 MB · apk</span>
+        </div>
+        <a class="dl-link" href="downloads/LYCloudPC-Android-2.12.apk" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 5h13a2 2 0 0 1 2 2v7H2a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm14 3h2.2a2 2 0 0 1 1.7.9l1.6 2.9V17h-1.4a2.5 2.5 0 0 1-4.9 0h-5.4a2.5 2.5 0 0 1-4.9 0H2v-1h17v-3.1L17.4 10H16V8Z"/></svg></span>
+        <div class="dl-cell-b">
+          <b>电视 / 手表</b>
+          <span>2.12 · 13.5 MB · 32 位兼容包</span>
+        </div>
+        <a class="dl-link" href="downloads/LYCloudPC-Android-2.12-32bit-TV-Wear.apk" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.6 2.2-1.6 2.7-.4 6.7 1.1 8.9.7 1.1 1.6 2.3 2.8 2.2 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 2-1.1 2.7-2.1.9-1.2 1.2-2.5 1.2-2.5-.1 0-2.4-.9-2.4-3.6ZM14.2 5.9c.6-.8 1-1.8.9-2.9-.9.1-2 .6-2.6 1.4-.6.7-1.1 1.8-.9 2.8 1 .1 2-.5 2.6-1.3Z"/></svg></span>
+        <div class="dl-cell-b">
+          <b>macOS</b>
+          <span>1.0.2 · 4.0 MB · Apple Silicon</span>
+        </div>
+        <a class="dl-link" href="downloads/LYCloudPC-macOS-1.0.2-arm64.dmg" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1 2v13h6V4H9Z"/></svg></span>
+        <div class="dl-cell-b">
+          <b>iOS</b>
+          <span>1.2.0 · 3.2 MB · 未签名 ipa</span>
+        </div>
+        <a class="dl-link" href="downloads/LYCloudPC-iOS-1.2.0-unsigned.ipa" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4h16a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm4 3-2 3 2 3v-2h3V9H8V7Zm7 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM7 19h10v1.5H7V19Z"/></svg></span>
+        <div class="dl-cell-b">
+          <b>Linux</b>
+          <span>1.0.2 · 31.8 MB · amd64 deb</span>
+        </div>
+        <a class="dl-link" href="https://github.com/xinshoubuwanm16/freepc/releases/latest/download/LYCloudPC-Linux-1.0.2-amd64.deb" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+
+      <div class="card dl-cell rv">
+        <span class="dl-cell-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm0 3v12h6V6H9Z"/></svg></span>
+        <div class="dl-cell-b">
+          <b>小米手环</b>
+          <span>9 / 10 / 11 · 246 KB · zip</span>
+        </div>
+        <a class="dl-link" href="downloads/LYCloudPC-MiBand-9-11.zip" download>下载<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h13m-5-5 5 5-5 5"/></svg></a>
+      </div>
+    </div>
+
+    <p class="dl-note rv"><b>安装说明：</b>Windows 版是单文件 exe，双击运行；macOS 版为 Apple Silicon 构建，首次打开可能需要在「系统设置 → 隐私与安全性」里允许；iOS 版是未签名 ipa，需要自行签名后安装；Linux 用 <code>sudo dpkg -i</code> 安装；电视、盒子与手表请用 32 位兼容包。</p>
+  </div>
+</section>
+
+<!-- ================================ FAQ ================================= -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="sec-label">常见问题</span>
+      <h2>群里问得比较多的几条</h2>
+    </div>
+
+    <div class="faq-wrap rv">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>云电脑真的免费吗？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>基础服务对普通用户免费，不收使用费，也不用绑支付方式。以后如果上线增强配置或增值功能，会提前在官方群里说明，现有免费功能不会突然收费。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>我这台老电脑带得动吗？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>运算和存储都在服务器上，本地只管显示画面、传键鼠，对配置要求不高。近几年出厂的普通笔记本、台式机没什么问题，更老的机器也可以先装上来试一下。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>卡顿或者干脆连不上，怎么排查？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>先看本地网络稳不稳，重启客户端或者换个时间再连。高峰期资源紧张的话，等一会儿通常就好了。还是不行，把<b>客户端版本号</b>和<b>报错截图</b>发到官方 QQ 群，方便定位。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>要注册账号吗？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>首次启动会引导完成初始化，具体登录方式以客户端里的提示为准。只连自己的机器时，也可以手动填地址和连接码，不一定非要登录。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>放在云电脑里的文件会丢吗？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>文件默认存在云端实例里，但实例可能因为资源调度被回收。重要资料请及时备份到自己的网盘或本地硬盘，别只留一份。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false"><span>手机、平板或电视上能用吗？</span><span class="faq-ic" aria-hidden="true"></span></button>
+        <div class="faq-a"><div>可以。安卓手机和平板装通用 apk；电视、盒子用 32 位兼容包，配遥控器或外接鼠标键盘；iPhone 需自行签名 ipa；小米手环 9/10/11 有单独的手表包。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ 结语 ================================ -->
+<section class="end-wrap">
+  <div class="wrap">
+    <div class="end-block rv">
+      <div class="end-glow" aria-hidden="true"></div>
+      <h2>客户端免费，<br class="br-pc">装好就能连</h2>
+      <p>不用升级硬件，也不用先付款。下载后按提示连接即可，遇到问题来群里说。</p>
+      <div class="end-btns">
+        <a class="btn btn-light btn-lg" href="downloads/LYCloudPC-Windows-1.4.4-x64.exe" download>下载 Windows 客户端</a>
+        <a class="btn btn-outline btn-lg" href="#download">其他平台</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================================ 页脚 ================================ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg class="mark" width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="9" fill="#2f6bfa"/>
+            <text x="16" y="21.5" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="800" fill="#fff" letter-spacing="-0.4">LY</text>
+          </svg>
+          <span class="brand-txt">LY云计算</span>
+        </a>
+        <p>免费的 Windows 云桌面。系统和应用在云端跑，本地只负责显示和输入。</p>
+      </div>
+      <div class="foot-col">
+        <h5>页面</h5>
+        <a href="index.html">返回首页</a>
+      <a href="#free">免费范围</a>
+        <a href="#features">功能</a>
+        <a href="#start">上手步骤</a>
+        <a href="#download">下载</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h5>联系</h5>
+        <a href="https://www.idclyy.com" target="_blank" rel="noopener">官网 www.idclyy.com</a>
+        <a href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=%2BIBhek7Ivz6yEy76AxVlqunxE3sNnrczMXEzMC3rs%2BmmS5lQUt44wGnDyE%2FsBbp9&amp;busi_data=eyJncm91cENvZGUiOiIxMTI1NjI0NDYyIiwidG9rZW4iOiJlUE9MSHpmRXNsNzJNVERsZi9xTGlGQzB4VUFmZmJiOTIrMmIzL2JJWk5aSDhMeXdBUGcwbzlBTkN4VGlDU0Y3IiwidWluIjoiMTQ0MzE5MzQ1NCJ9&amp;data=77IceYZAiim9Gyu-5hUL94epTZUIc2BRQEHc0ITUJkJ5bo4ik2RZ6Itiuaebg0X7Aiew3ImOF1JqLB9K1jSktA&amp;svctype=4&amp;tempid=h5_group_info" target="_blank" rel="noopener">官方 QQ 群 1125624462</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 LY云计算 · www.idclyy.com</span>
+      <span>Windows 1.4.4 · Android 2.12 · macOS 1.0.2 · iOS 1.2.0 · Linux 1.0.2</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
