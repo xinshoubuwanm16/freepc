@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>
 /* 应用内直接进入官网，不再显示选择页 */
-if (/(^|\.)workbuddy\.host$/i.test(location.hostname)) {
+var h = location.hostname;
+var isPages = /(^|\.)github\.io$/i.test(h) || /^(localhost|127\.0\.0\.1|\[::1\])$/i.test(h);
+if (!isPages) {
   location.replace("pc.html" + location.search + location.hash);
 }
 </script>
@@ -45,7 +47,7 @@ if (/(^|\.)workbuddy\.host$/i.test(location.hostname)) {
 
   <div class="entries">
 
-    <a class="entry" href="https://ly-cloudpc.app.workbuddy.host/?sharecode=LK5NYNLHI5">
+    <a class="entry" href="https://3000-opxba44zhwqucocse5avmc3i6dtvndaijp6x2uro.ap-nanjing.agentos-run.net/">
       <div class="entry-top">
         <span class="entry-ic">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -54,12 +56,12 @@ if (/(^|\.)workbuddy\.host$/i.test(location.hostname)) {
           </svg>
         </span>
         <span class="tag">推荐 · 速度快</span>
-        <span class="pl" data-pl="https://ly-cloudpc.app.workbuddy.host/?sharecode=LK5NYNLHI5"><i></i><b>测速中</b></span>
+        <span class="pl" data-pl="https://3000-opxba44zhwqucocse5avmc3i6dtvndaijp6x2uro.ap-nanjing.agentos-run.net/"><i></i><b>测速中</b></span>
       </div>
       <h2>WorkBuddy 应用</h2>
       <p>在应用内直接打开，<b>加载快、连接稳</b>，手机和电脑都能进。发布后自动获取最新内容，日常用优先走这个。</p>
       <div class="entry-foot">
-        <span class="entry-url">ly-cloudpc.app.workbuddy.host</span>
+        <span class="entry-url">ap-nanjing.agentos-run.net</span>
         <span class="entry-go">进入应用
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h14m-6-6 6 6-6 6"/></svg>
         </span>

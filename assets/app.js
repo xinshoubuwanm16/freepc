@@ -101,9 +101,12 @@
     }, { passive: true });
   }
   /* ---------------- 应用内入口是 pc.html，隐藏绕回选择页的链接 ---------------- */
-  if (/workbuddy\.host$/i.test(location.hostname)) {
+  (function () {
+    var h = location.hostname;
+    var isPages = /(^|\.)github\.io$/i.test(h) || /^(localhost|127\.0\.0\.1|\[::1\])$/i.test(h);
+    if (isPages) return;
     document.querySelectorAll(".home-link").forEach(function (a) {
       a.parentNode.removeChild(a);
     });
-  }
+  })();
 })();
