@@ -473,6 +473,35 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   padding: 2px 6px; border-radius: 5px; background: rgba(9,9,10,.05); color: var(--ink-2);
 }
 
+/* Android 测试版（Beta）提示卡 */
+.beta-card {
+  margin-top: 14px; padding: 20px 22px; border-radius: var(--r-md);
+  background: #fffaf1; border-color: #f1d9a8; box-shadow: var(--sh-1);
+}
+.beta-card:hover { transform: translateY(-3px); box-shadow: var(--sh-2); border-color: #e8bf74; }
+.beta-top { display: flex; align-items: center; gap: 14px; }
+.beta-ic {
+  display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; flex: none;
+  background: #ffeecb; color: #b25e09;
+}
+.beta-ic svg { width: 20px; height: 20px; }
+.beta-b { min-width: 0; }
+.beta-hd { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.beta-hd b { font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.beta-tag {
+  display: inline-block; padding: 1px 8px; border-radius: 999px;
+  font-size: 11px; font-weight: 700; letter-spacing: .04em;
+  color: #9a4d00; background: #ffe3ad; border: 1px solid #f3cb82;
+}
+.beta-meta { margin-top: 3px; font-size: 12px; color: var(--faint); }
+.beta-link { color: #b25e09; }
+.beta-link:hover { color: #8a4b00; }
+.beta-warn {
+  margin-top: 12px; padding-top: 12px; border-top: 1px dashed #edd7ad;
+  font-size: 12.5px; line-height: 1.75; color: #7a4a10;
+}
+.beta-warn b { font-weight: 700; color: #8a4b00; }
+
 /* --------------------------------- FAQ ---------------------------------- */
 .faq-wrap { max-width: 860px; margin: 46px auto 0; }
 .faq-item { border-top: 1px solid var(--line); }
@@ -665,6 +694,17 @@ body { -webkit-tap-highlight-color: rgba(9, 9, 10, 0); }
   .dl-file { font-size: 11.5px; word-break: break-all; }
   .dl-cell { padding: 17px 18px; gap: 12px; }
   .dl-link { padding: 9px 2px 9px 8px; margin-right: -2px; }
+  .beta-card { padding: 17px 18px; }
+  .beta-top { gap: 12px; }
+  .beta-link { padding: 9px 2px 9px 8px; margin-right: -2px; }
   .faq-q { font-size: 15.5px; padding: 18px 2px; }
   .faq-a > div { padding: 0 24px 20px 2px; font-size: 14px; }
+}
+
+@media (max-width: 350px) {
+  .beta-top { flex-wrap: wrap; }
+  .beta-b { flex: 1 1 140px; }
+  .beta-hd { gap: 6px; }
+  .beta-meta { white-space: nowrap; }
+  .beta-link { order: 3; margin-left: auto; }
 }
